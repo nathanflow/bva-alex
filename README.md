@@ -1,7 +1,7 @@
 # BVA Calculator — Webflow Cloud
 
 Webflow Value Consulting revenue uplift projection tool, deployed as an Astro
-app on Webflow Cloud.
+app on Webflow Cloud
 
 ## Project structure
 
